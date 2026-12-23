@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09070b">
+  <title>A Year of Us — 2027 | KAJUKATLI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <div id="particles" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top">K<span>♥</span>K</a>
+    <div class="progress-wrap"><div id="progress"></div></div>
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle music">♫ <span>Sound off</span></button>
+  </header>
+
+  <main id="top">
+    <!-- 01: Secret entry -->
+    <section class="screen active hero-screen" id="entry">
+      <div class="eyebrow">A LITTLE SOMETHING, MADE JUST FOR YOU</div>
+      <div class="envelope-wrap">
+        <div class="envelope-glow"></div>
+        <div class="envelope" aria-hidden="true"><div class="envelope-flap"></div><div class="envelope-heart">♥</div></div>
+      </div>
+      <p class="tiny-label">A SECRET SURPRISE AWAITS</p>
+      <h1>Hey, <em>Kajukatli!</em></h1>
+      <p class="lead">Someone made a little world just for you.<br>Ready to step inside?</p>
+      <button class="primary-btn" data-next="welcome">Unlock your surprise <span>↗</span></button>
+      <p class="micro">P.S. Explore every little surprise. 🤭</p>
+    </section>
+
+    <!-- 02: Welcome -->
+    <section class="screen celebration-screen" id="welcome">
+      <div class="eyebrow">A NEW CHAPTER BEGINS</div>
+      <div class="countdown" id="countdown">3</div>
+      <p class="tiny-label">HERE'S TO ANOTHER YEAR OF US</p>
+      <h2>HAPPY NEW YEAR<br><em>2027!</em></h2>
+      <p class="lead">Another year, another 365 days of annoying each other. 😂❤️</p>
+      <button class="primary-btn" data-next="memories">Let's begin <span>↗</span></button>
+    </section>
+
+    <!-- 03: Memories -->
+    <section class="screen" id="memories">
+      <div class="eyebrow">CHAPTER 01 · OUR LITTLE WORLD</div>
+      <h2>A few memories,<br><em>a million feelings.</em></h2>
+      <p class="section-intro">A tiny gallery of moments that made 2026 a little more special.</p>
+      <div class="memory-grid">
+        <figure class="memory-card"><img src="photos/photo1.jpg" alt="Memory 1"><figcaption>Our kind of chaos. 💗</figcaption></figure>
+        <figure class="memory-card"><img src="photos/photo2.jpg" alt="Memory 2"><figcaption>Random days, special memories.</figcaption></figure>
+        <figure class="memory-card"><img src="photos/photo3.jpg" alt="Memory 3"><figcaption>Unlimited nonsense. 😂</figcaption></figure>
+        <figure class="memory-card"><img src="photos/photo4.jpg" alt="Memory 4"><figcaption>One for the memory book.</figcaption></figure>
+        <figure class="memory-card"><img src="photos/photo5.jpg" alt="Memory 5"><figcaption>Laughs I'll never forget.</figcaption></figure>
+        <figure class="memory-card"><img src="photos/photo6.jpg" alt="Memory 6"><figcaption>Just us being us.</figcaption></figure>
+        <figure class="memory-card extra-photo"><img src="photos/photo7.jpg" alt="Memory 7"><figcaption>A little more of our story. ✨</figcaption></figure>
+      </div>
+      <p class="micro">Tap any photo to see it bigger.</p>
+      <button class="primary-btn" data-next="award">Next surprise <span>↗</span></button>
+    </section>
+
+    <!-- 04: Award -->
+    <section class="screen award-screen" id="award">
+      <div class="eyebrow">CHAPTER 02 · OFFICIAL ANNOUNCEMENT</div>
+      <div class="trophy">🏆</div>
+      <p class="tiny-label">THE ONE AND ONLY</p>
+      <h2 class="award-title">THE BESTTESTTTESTTT<br><em>FRIENDDD OF THE YEAR</em><br>AWARD</h2>
+      <div class="award-recipient">EXCLUSIVELY FOR <strong>KAJUKATLI</strong> 💗</div>
+      <p class="section-intro">For outstanding achievements in making life louder, funnier and a whole lot more memorable.</p>
+      <div class="award-list">
+        <div>Drama Queen of the Year <span>🎭</span></div>
+        <div>Professional Irritation Specialist <span>😂</span></div>
+        <div>Cutest Trouble Maker <span>💗</span></div>
+        <div>Unlimited Bakbak Champion <span>🏅</span></div>
+        <div>My Favourite Human Award <span>🫶</span></div>
+      </div>
+      <button class="primary-btn" data-next="letter">Accept your award <span>↗</span></button>
+    </section>
+
+    <!-- 05: Letter -->
+    <section class="screen letter-screen" id="letter">
+      <div class="eyebrow">CHAPTER 03 · FROM MY HEART</div>
+      <h2>Things I never<br><em>said out loud...</em></h2>
+      <div class="letter-envelope" id="letterEnvelope">
+        <div class="letter-seal">♥</div>
+        <p>A letter for you</p>
+        <button class="primary-btn" id="openLetter">Open your letter 💌</button>
+      </div>
+      <article class="letter-paper hidden" id="letterPaper">
+        <div class="letter-top">A LITTLE NOTE FOR SOMEONE SPECIAL</div>
+        <div id="typedLetter"></div>
+        <span class="typing-cursor">|</span>
+      </article>
+      <button class="primary-btn hidden" id="letterNext" data-next="message">Keep this close <span>↗</span></button>
+    </section>
+
+    <!-- 06: Message -->
+    <section class="screen" id="message">
+      <div class="eyebrow">CHAPTER 04 · A WISH FOR YOU</div>
+      <div class="wish-star">✦</div>
+      <h2>One little wish<br><em>for your 2027...</em></h2>
+      <div class="wish-card">
+        <p>I hope this year brings you happiness, confidence, beautiful opportunities and countless reasons to smile.</p>
+        <p>Never stop being the person you are. You deserve all the beautiful things life has to offer.</p>
+        <p class="wish-sign">Keep shining, KAJUKATLI. ✨</p>
+      </div>
+      <button class="primary-btn" data-next="finale">One last chapter <span>↗</span></button>
+    </section>
+
+    <!-- 07: Finale -->
+    <section class="screen finale-screen" id="finale">
+      <div class="eyebrow">CHAPTER 05 · THE COUNTDOWN</div>
+      <p class="tiny-label">READY?</p>
+      <div class="final-count" id="finalCount">3</div>
+      <h2>HAPPIEST NEW YEAR<br><em>2027</em></h2>
+      <p class="final-name">KAJUKATLI 💗</p>
+      <p class="lead">Here's to more memories, more laughter and more of our madness.</p>
+      <button class="primary-btn" data-next="gift">There's one last surprise <span>↗</span></button>
+    </section>
+
+    <!-- 08: Gift -->
+    <section class="screen gift-screen" id="gift">
+      <div class="eyebrow">THE LAST LITTLE SURPRISE</div>
+      <h2>You thought we were<br><em>done? 🤭</em></h2>
+      <div class="gift-box" id="giftBox" role="button" tabindex="0" aria-label="Open the gift">
+        <div class="gift-lid"></div><div class="gift-bow"></div><div class="gift-ribbon"></div><div class="gift-body"></div>
+      </div>
+      <p class="lead" id="giftHint">Tap the gift to open it 🎁</p>
+      <div class="final-note hidden" id="finalNote">
+        <p>Here's to 365 new chances to make memories, laugh like idiots and create stories worth remembering.</p>
+        <h3>HERE'S TO US, KAJUKATLI! 💗</h3>
+        <p class="signature">From your favourite headache,<br><strong>KUCHU PUCHU 🤌🏻❤️</strong></p>
+        <button class="secondary-btn" id="replay">Replay our little story ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="photo-modal" id="photoModal"><button id="closeModal" aria-label="Close">×</button><img id="modalImage" src="" alt="Selected memory"></div>
+  <footer>MADE WITH LOTS OF LOVE & EFFORT <span>♥</span> · KUCHU PUCHU</footer>
+  <script src="script.js"></script>
+</body>
+</html>
